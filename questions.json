@@ -1,0 +1,49 @@
+{
+    "Python": [
+        {"q": "Python yaratuvchisi kim?", "o": ["Guido van Rossum", "Elon Musk", "Bill Gates", "Dennis Ritchie"], "c": 0},
+        {"q": "Qaysi ma'lumot turi o'zgarmas (immutable)?", "o": ["Tuple", "List", "Set", "Dict"], "c": 0},
+        {"q": "Ekranga chiqarish funksiyasi qaysi?", "o": ["print()", "echo()", "log()", "display()"], "c": 0},
+        {"q": "Ro'yxat oxiriga element qo'shish metodi?", "o": [".append()", ".add()", ".push()", ".insert()"], "c": 0},
+        {"q": "Lug'atning faqat kalitlarini olish?", "o": [".keys()", ".values()", ".items()", ".get()"], "c": 0},
+        {"q": "Python qaysi yili e'lon qilingan?", "o": ["1991", "1989", "2000", "1995"], "c": 0},
+        {"q": "Klass yaratish kalit so'zi?", "o": ["class", "def", "struct", "object"], "c": 0},
+        {"q": "Faylni ochish funksiyasi?", "o": ["open()", "read()", "file()", "start()"], "c": 0},
+        {"q": "Python-da anonim funksiyalar nima deyiladi?", "o": ["Lambda", "Inline", "Short", "Fast"], "c": 0},
+        {"q": "Qaysi operator darajaga ko'taradi?", "o": ["**", "^", "^^", "*"], "c": 0}
+    ],
+    "Aiogram": [
+        {"q": "Aiogram nima?", "o": ["Telegram Bot kutubxonasi", "Veb freymvork", "Ma'lumotlar bazasi", "O'yin dvigateli"], "c": 0},
+        {"q": "Asinxron funksiya qaysi so'z bilan boshlanadi?", "o": ["async def", "await def", "def async", "sync def"], "c": 0},
+        {"q": "Foydalanuvchi holatini saqlash tizimi?", "o": ["FSM", "HTTP", "SSL", "DNS"], "c": 0},
+        {"q": "Xabarni tahrirlash metodi?", "o": ["edit_text()", "update_text()", "change_text()", "set_text()"], "c": 0},
+        {"q": "Aiogram 3.x versiyasida asosiy klass?", "o": ["Dispatcher", "Bot", "Router", "Hammasi"], "c": 3},
+        {"q": "Botga kelgan har qanday xabarni ushlash?", "o": ["@dp.message()", "@dp.update()", "@dp.catch()", "@dp.handler()"], "c": 0},
+        {"q": "Foydalanuvchi ID-sini qanday olish mumkin?", "o": ["message.from_user.id", "message.chat.id", "message.user.id", "Dastlabki ikkitasi"], "c": 3},
+        {"q": "Botga rasm yuborish metodi?", "o": ["answer_photo()", "send_image()", "push_photo()", "reply_photo()"], "c": 0}
+    ],
+    "HTML": [
+        {"q": "HTML kengaytmasi nima?", "o": ["HyperText Markup Language", "HighText Machine Language", "HyperLink Main Language", "None"], "c": 0},
+        {"q": "Eng kichik sarlavha tegi?", "o": ["<h6>", "<h1>", "<h3>", "<h5>"], "c": 0},
+        {"q": "Yangi oyna ochish uchun target qiymati?", "o": ["_blank", "_self", "_parent", "_top"], "c": 0},
+        {"q": "Tartiblangan ro'yxat yaratish tegi?", "o": ["<ol>", "<ul>", "<li>", "<dl>"], "c": 0},
+        {"q": "Rasm qo'shish tegi?", "o": ["<img>", "<picture>", "<src>", "<image>"], "c": 0},
+        {"q": "HTML-da link yaratish?", "o": ["<a href='...'>", "<link src='...'>", "<url>...", "<href>"], "c": 0},
+        {"q": "Sahifa sarlavhasi qayerda yoziladi?", "o": ["<title>", "<head>", "<h1>", "<meta>"], "c": 0}
+    ],
+    "CSS": [
+        {"q": "Matn rangini o'zgartirish?", "o": ["color", "text-color", "font-style", "background"], "c": 0},
+        {"q": "ID selektori belgisi?", "o": ["#", ".", "@", "&"], "c": 0},
+        {"q": "Elementning tashqi masofasi?", "o": ["margin", "padding", "border", "spacing"], "c": 0},
+        {"q": "Shrift qalinligini belgilash?", "o": ["font-weight", "font-style", "text-bold", "weight"], "c": 0},
+        {"q": "Fon rasmini qo'shish?", "o": ["background-image", "bg-image", "image-bg", "background-url"], "c": 0},
+        {"q": "Elementni o'rtaga keltirish (Flexbox)?", "o": ["justify-content: center", "align: center", "text-align: middle", "margin: auto"], "c": 0}
+    ],
+    "JavaScript": [
+        {"q": "O'zgarmas o'zgaruvchi?", "o": ["const", "let", "var", "static"], "c": 0},
+        {"q": "JS-da '5' + 5 natijasi?", "o": ["55", "10", "Error", "NaN"], "c": 0},
+        {"q": "Massivga element qo'shish metodi?", "o": [".push()", ".add()", ".append()", ".insert()"], "c": 0},
+        {"q": "Funksiya qanday e'lon qilinadi?", "o": ["function my()", "def my()", "func my()", "method my()"], "c": 0},
+        {"q": "JS qayerda ishlaydi?", "o": ["Brauzerda va Serverda", "Faqat brauzerda", "Faqat Windowsda", "Faqat telefonda"], "c": 0},
+        {"q": "Oyna chiqarish (ogohlantirish)?", "o": ["alert()", "msg()", "print()", "confirm()"], "c": 0}
+    ]
+}
